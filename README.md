@@ -1,2 +1,2 @@
-# web-development-
+# web-development
 to develop a application
